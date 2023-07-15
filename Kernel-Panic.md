@@ -1,0 +1,1 @@
+https://learn.microsoft.com/en-us/troubleshoot/azure/virtual-machines/linux-kernel-panic-troubleshooting
