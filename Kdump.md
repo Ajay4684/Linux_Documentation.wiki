@@ -11,3 +11,5 @@ https://www.ibm.com/docs/en/linux-on-systems?topic=kdump-how-works
 https://www.linuxtechi.com/how-to-enable-kdump-on-rhel-7-and-centos-7/
 
 https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/kernel_administration_guide/kernel_crash_dump_guide
+
+https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/kernel_administration_guide/kernel_crash_dump_guide#tabl-supported-kdump-filtering-levels
