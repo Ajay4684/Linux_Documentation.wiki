@@ -5,3 +5,5 @@ Kernel Dump is a program used to capture the system dump in the event of kernel 
 [Kdump]is a way to acquire a crashed Linux kernel dump, but finding documents that explain its usage and internals can be challenging. In this article, I'll examine the basics of kdump usage and look at the internals of kdump/kexec kernel implementation.
 
 [Kexec] is a Linux kernel-to-kernel boot loader that helps to boot the second kernel from the context of first kernel. Kexec shuts down the first kernel, bypasses the BIOS or firmware stage, and jumps to second kernel. Thus, reboots become faster in absence of the BIOS stage.
+
+https://www.ibm.com/docs/en/linux-on-systems?topic=kdump-how-works
