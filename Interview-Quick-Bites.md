@@ -46,6 +46,6 @@ Anna Alix
 dmsetup ls
 dmsetup table lv
 
-echo "- - -" > /sys/class/scsi_host/host0/scan
+~~echo "- - -" > /sys/class/scsi_host/host0/scan ~~
 path grouping policy - round-robin / multibus
 
