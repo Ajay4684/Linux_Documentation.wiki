@@ -1,0 +1,9 @@
+LDAP 389
+POP3 110
+IMAP 143
+SMTP 25
+HTTP 80
+HTTPS 443
+SSH 22
+Telnet 23
+FTP 21 control data and 20 for Data
