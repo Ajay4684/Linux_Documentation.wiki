@@ -49,3 +49,8 @@ Specifies the option that need to be used by the dump (backup utility) program. 
 • The sixth field (fsck)
 1 – For the root filesystem.
 2 –  Filesystems will be checked after the root filesystem.
+   this will happen if we reach maximum mount counts or maximum number of days count ...but not for each reboot
+   and incase if we dont put 2 option fsck will not perform even we number of days or mount count
+   
+   above all if we need to force fsck after next reboot , we need create => /forcefsck
+
