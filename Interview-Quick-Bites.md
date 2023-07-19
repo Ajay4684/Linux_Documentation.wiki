@@ -4,10 +4,10 @@ Definations:
 2) An Orphan Process is a process that has lost its parent process.
 3)  Once we press the power button.
     - systems goes to POST( Powen on self test).
-	- then the BIOD identifies the boot disk and loads the GRUB locatd in the MBR.
-	- Grub loads the spalsh image and grub.config files on to the screen.
-	- Base on grub menu configuraion kernel selection will happen.
-	- Kernel loads in to the memory and with thr help of initramfs it mounts the root FS and starts the systemd service.
+	- then the BIOD identifies the boot disk and loads the GRUB located in the MBR.
+	- Grub loads the splash image and grub.config files on to the screen.
+	- Based on grub menu configuration kernel selection will happen.
+	- Kernel loads in to the memory and with the help of initramfs it mounts the root FS and starts the systemd service.
     - then systemd services starts the services based on the target configured.
 4) NFS is network file system , which we can mount access the file system via network .
                                -  we can use the file systems across multiple servers for sharing the data.
@@ -46,6 +46,6 @@ Anna Alix
 dmsetup ls
 dmsetup table lv
 
-~~echo "- - -" > /sys/class/scsi_host/host0/scan ~~
+echo "- - -" > /sys/class/scsi_host/host0/scan 
 path grouping policy - round-robin / multibus
 
